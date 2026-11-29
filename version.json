@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-28",
-  "updatedAt": "2026-11-28T03:07:45.200Z",
+  "version": "2026-11-29",
+  "updatedAt": "2026-11-29T01:53:52.400Z",
   "files": {
     "market-daily.json": {
-      "bytes": 239295,
-      "sha1": "13d15f387ede1dce2760a558acf691ad04cc3b9b"
+      "bytes": 239224,
+      "sha1": "988f7abcaf4896a2428564858f5455930190a92c"
     },
     "market-busan.json": {
       "bytes": 3221,
