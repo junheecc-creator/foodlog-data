@@ -1,10 +1,10 @@
 {
-  "version": "2026-11-30",
-  "updatedAt": "2026-11-30T02:29:45.427Z",
+  "version": "2026-12-01",
+  "updatedAt": "2026-12-01T09:45:26.511Z",
   "files": {
     "market-daily.json": {
-      "bytes": 239202,
-      "sha1": "8d1b278d45610fca3af9523c84ce83654f654179"
+      "bytes": 239347,
+      "sha1": "14c7470bb8334e51ebdee1ea227208f7626ddb04"
     },
     "market-busan.json": {
       "bytes": 3221,
@@ -28,7 +28,7 @@
     },
     "dict-monthly.json": {
       "bytes": 20530,
-      "sha1": "5280c07212d9d66a6493ba6c673d9ee36fb6c3d0"
+      "sha1": "76e0474beecec869658e8116c7a2fd80f28e613d"
     }
   }
 }
