@@ -1,18 +1,18 @@
 {
-  "version": "2026-12-01",
-  "updatedAt": "2026-12-01T09:45:26.511Z",
+  "version": "2026-12-03",
+  "updatedAt": "2026-12-03T20:53:39.399Z",
   "files": {
     "market-daily.json": {
-      "bytes": 239347,
-      "sha1": "14c7470bb8334e51ebdee1ea227208f7626ddb04"
+      "bytes": 239299,
+      "sha1": "f62d9e80ec9d4c5da42b394b5f6ece695320fc2c"
     },
     "market-busan.json": {
       "bytes": 3221,
       "sha1": "546b920b6b8c34d55399a8c3f20c60fae34ee258"
     },
     "seasonal.json": {
-      "bytes": 195776,
-      "sha1": "8ad09b1cadd6e6aa872e7771e61f7477beb37f3c"
+      "bytes": 197964,
+      "sha1": "4a514e8e06afe4533227e4422a2b5d842f9138b6"
     },
     "wipan-daily.json": {
       "bytes": 264416,
